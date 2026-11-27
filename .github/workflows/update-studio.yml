@@ -1,0 +1,45 @@
+name: Update Living Studio Profile
+
+on:
+  schedule:
+    # Runs every 3 hours to sync WIB time-of-day, live weather & GitHub stats
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_studio.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update-studio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate adaptive Living Studio SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: AnasHarun1
+        run: python scripts/generate_studio.py
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/studio-light.svg assets/studio-dark.svg
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh living studio SVG"
+            git push
+          fi
