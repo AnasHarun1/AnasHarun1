@@ -2,8 +2,8 @@ name: Update Living Studio Profile
 
 on:
   schedule:
-    # Runs every 3 hours to sync WIB time-of-day, live weather & GitHub stats
-    - cron: "0 */3 * * *"
+    # Off-peak minute (:17) every 2 hours to avoid GitHub Actions :00 queue drops
+    - cron: "17 */2 * * *"
   workflow_dispatch:
   push:
     branches:

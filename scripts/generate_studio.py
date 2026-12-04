@@ -232,7 +232,7 @@ def render_svg(is_dark: bool, mood: str, time_str: str, hour_deg: float, min_deg
         },
     }
     c = palettes[mood]
-    badge = f"{time_str} · {c['moodLabel']} · INDONESIA"
+    badge = f"{c['moodLabel']} · INDONESIA"
     stack_str = " · ".join(langs[:4])
     stats_line = (
         f"{commits:,} CONTRIBUTIONS (YTD)  ·  STACK: {stack_str}"
