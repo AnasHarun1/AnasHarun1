@@ -123,24 +123,24 @@
   <defs>
     <clipPath id="outerClip"><rect x="0.5" y="0.5" width="879" height="391" rx="14"/></clipPath>
     <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1e2126"/><stop offset="100%" stop-color="#171a1f"/>
+      <stop offset="0%" stop-color="#171b22"/><stop offset="100%" stop-color="#11151b"/>
     </linearGradient>
     <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#7dd3fc"/><stop offset="55%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#fef3c7"/>
+      <stop offset="0%" stop-color="#1e293b"/><stop offset="55%" stop-color="#334155"/><stop offset="100%" stop-color="#475569"/>
     </linearGradient>
     <linearGradient id="lampLight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.0"/>
-      <stop offset="65%" stop-color="#fbbf24" stop-opacity="0.00"/>
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.56"/>
+      <stop offset="65%" stop-color="#fbbf24" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="screenGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.07"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="screenGlass" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
     </linearGradient>
     <linearGradient id="sunBeam" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.17"/><stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="transparent" stop-opacity="0.0"/><stop offset="100%" stop-color="transparent" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="webHeroGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#c26d4a"/><stop offset="100%" stop-color="#8c3b19"/>
@@ -152,39 +152,55 @@
   <g clip-path="url(#outerClip)">
     <!-- Studio Wall -->
     <rect width="880" height="392" fill="url(#wallG)" />
-    <line x1="0" y1="292" x2="880" y2="292" stroke="#2d313a" stroke-width="1" opacity="0.65" />
+    <line x1="0" y1="292" x2="880" y2="292" stroke="#262d38" stroke-width="1" opacity="0.65" />
 
     <!-- Left Studio Window -->
     <rect x="40" y="29" width="376" height="222" rx="7" fill="#000000" opacity="0.06" />
-    <rect x="36" y="24" width="376" height="222" rx="7" fill="#2d313a" />
+    <rect x="36" y="24" width="376" height="222" rx="7" fill="#262d38" />
 
     <g clip-path="url(#winArea)">
       <rect x="46" y="34" width="356" height="202" fill="url(#skyG)" />
+      <rect x="46" y="34" width="356" height="202" fill="#e0f2fe" class="flash-rain" />
       
       
-              <circle cx="150" cy="82" r="36" fill="#fde68a" opacity="0.16" />
-              <circle cx="150" cy="82" r="22" fill="#fde68a" opacity="0.94" />
-              
-      
-              <g class="cloud-a" opacity="0.72" fill="#ffffff">
+              <g class="cloud-a" opacity="0.45" fill="#94a3b8">
                 <rect x="40" y="70" width="76" height="16" rx="8"/>
                 <rect x="56" y="60" width="44" height="14" rx="7"/>
               </g>
-              <g class="cloud-b" opacity="0.48" fill="#ffffff">
+              <g class="cloud-b" opacity="0.35" fill="#cbd5e1">
                 <rect x="40" y="112" width="58" height="12" rx="6"/>
               </g>
-              <g class="bird-a" stroke="#475569" stroke-width="1.4" fill="none" stroke-linecap="round">
-                <path d="M 60 98 Q 64 94 68 98 Q 72 94 76 98" />
-                <path d="M 82 106 Q 85 103 88 106 Q 91 103 94 106" />
-              </g>
-              <g class="bird-b" stroke="#64748b" stroke-width="1.1" fill="none" stroke-linecap="round">
-                <path d="M 55 72 Q 58 69 61 72 Q 64 69 67 72" />
-              </g>
-      <path d="M 46 236 L 46 184 L 118 156 L 192 178 L 274 148 L 352 174 L 402 158 L 402 236 Z" fill="#82adc9" opacity="0.72" />
-      <path d="M 46 236 L 46 196 L 78 196 L 78 180 L 112 180 L 112 204 L 154 204 L 154 174 L 188 174 L 188 198 L 236 198 L 236 184 L 272 184 L 272 206 L 316 206 L 316 176 L 358 176 L 358 196 L 402 196 L 402 236 Z" fill="#567892" />
-      <path d="M 46 236 Q 74 212 106 226 Q 134 210 162 236 M 286 236 Q 318 214 354 224 Q 378 212 402 236 Z" fill="#3f637a" opacity="0.65" />
+      <path d="M 46 236 L 46 184 L 118 156 L 192 178 L 274 148 L 352 174 L 402 158 L 402 236 Z" fill="#273549" opacity="0.72" />
+      <path d="M 46 236 L 46 196 L 78 196 L 78 180 L 112 180 L 112 204 L 154 204 L 154 174 L 188 174 L 188 198 L 236 198 L 236 184 L 272 184 L 272 206 L 316 206 L 316 176 L 358 176 L 358 196 L 402 196 L 402 236 Z" fill="#172030" />
+      <path d="M 46 236 Q 74 212 106 226 Q 134 210 162 236 M 286 236 Q 318 214 354 224 Q 378 212 402 236 Z" fill="#111826" opacity="0.65" />
       
-      
+              <g fill="#fde68a">
+                <rect x="86" y="188" width="4" height="5" opacity="0.82"/><rect x="96" y="188" width="4" height="5" class="win-flicker-1"/>
+                <rect x="162" y="182" width="4" height="5" opacity="0.82"/><rect x="172" y="192" width="4" height="5" class="win-flicker-2"/>
+                <rect x="244" y="192" width="4" height="5" opacity="0.82"/><rect x="256" y="192" width="4" height="5" opacity="0.78"/>
+                <rect x="326" y="184" width="4" height="5" class="win-flicker-2"/><rect x="338" y="184" width="4" height="5" opacity="0.82"/>
+                <rect x="326" y="196" width="4" height="5" opacity="0.8"/>
+              </g>
+      <line x1="58" y1="26" x2="52" y2="44" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.70s linear 0.00s infinite;" />
+              <line x1="78" y1="45" x2="72" y2="63" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.84s linear 0.11s infinite;" />
+              <line x1="98" y1="64" x2="92" y2="82" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.98s linear 0.22s infinite;" />
+              <line x1="118" y1="38" x2="112" y2="56" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 1.12s linear 0.33s infinite;" />
+              <line x1="138" y1="57" x2="132" y2="75" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.70s linear 0.44s infinite;" />
+              <line x1="158" y1="31" x2="152" y2="49" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.84s linear 0.55s infinite;" />
+              <line x1="178" y1="50" x2="172" y2="68" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.98s linear 0.66s infinite;" />
+              <line x1="198" y1="69" x2="192" y2="87" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 1.12s linear 0.77s infinite;" />
+              <line x1="218" y1="43" x2="212" y2="61" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.70s linear 0.88s infinite;" />
+              <line x1="238" y1="62" x2="232" y2="80" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.84s linear 0.99s infinite;" />
+              <line x1="258" y1="36" x2="252" y2="54" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.98s linear 0.00s infinite;" />
+              <line x1="278" y1="55" x2="272" y2="73" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 1.12s linear 0.11s infinite;" />
+              <line x1="298" y1="29" x2="292" y2="47" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.70s linear 0.22s infinite;" />
+              <line x1="318" y1="48" x2="312" y2="66" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.84s linear 0.33s infinite;" />
+              <line x1="338" y1="67" x2="332" y2="85" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.98s linear 0.44s infinite;" />
+              <line x1="358" y1="41" x2="352" y2="59" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 1.12s linear 0.55s infinite;" />
+              <line x1="378" y1="60" x2="372" y2="78" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.70s linear 0.66s infinite;" />
+              <line x1="398" y1="34" x2="392" y2="52" stroke="#bae6fd" stroke-width="1.2" stroke-linecap="round" style="animation: rainFall 0.84s linear 0.77s infinite;" />
+              <ellipse cx="145" cy="75" rx="2" ry="3.5" fill="#e0f2fe" class="glass-drop-1" />
+              <ellipse cx="310" cy="60" rx="1.8" ry="3.2" fill="#e0f2fe" class="glass-drop-2" />
       <polygon points="105,34 152,34 78,236 46,236" fill="#ffffff" opacity="0.09" />
       <polygon points="295,34 316,34 242,236 221,236" fill="#ffffff" opacity="0.06" />
       <g class="curtain-sway">
@@ -193,32 +209,28 @@
       </g>
     </g>
 
-    <line x1="224" y1="34" x2="224" y2="236" stroke="#2d313a" stroke-width="6" />
-    <line x1="46" y1="164" x2="402" y2="164" stroke="#2d313a" stroke-width="5" />
-    <rect x="28" y="238" width="392" height="12" rx="3" fill="#383d47" />
+    <line x1="224" y1="34" x2="224" y2="236" stroke="#262d38" stroke-width="6" />
+    <line x1="46" y1="164" x2="402" y2="164" stroke="#262d38" stroke-width="5" />
+    <rect x="28" y="238" width="392" height="12" rx="3" fill="#313a47" />
     <rect x="34" y="250" width="380" height="5" fill="#000000" opacity="0.09" />
 
     
-            <polygon points="46,34 402,34 548,292 120,292" fill="url(#sunBeam)" />
-            <circle cx="195" cy="175" r="1.8" fill="#fef08a" class="dust-a" />
-            <circle cx="290" cy="215" r="1.4" fill="#ffffff" class="dust-b" />
-            <circle cx="360" cy="165" r="1.6" fill="#fef08a" class="dust-c" />
 
     <!-- Editorial Greeting -->
-    <text x="448" y="46" fill="#c26d4a" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.4">● MORNING COFFEE · INDONESIA</text>
-    <text x="448" y="81" fill="#f1f5f9" font-size="27" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Halo, saya AnasHarun.</text>
-    <text x="448" y="105" fill="#94a3b8" font-size="13" font-family="system-ui, -apple-system, sans-serif">Full-Stack Engineer, AI/ML Builder &amp; UI Craftsman.</text>
+    <text x="448" y="46" fill="#38bdf8" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" letter-spacing="1.4">● RAINY DEEP FOCUS · INDONESIA</text>
+    <text x="448" y="81" fill="#e6edf3" font-size="27" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Halo, saya AnasHarun.</text>
+    <text x="448" y="105" fill="#8b95a5" font-size="13" font-family="system-ui, -apple-system, sans-serif">Full-Stack Engineer, AI/ML Builder &amp; UI Craftsman.</text>
 
     <!-- Live Sweeping Analog Wall Clock -->
     <g transform="translate(824, 68)">
       <circle cx="2" cy="3" r="22" fill="#000000" opacity="0.07" />
-      <circle cx="0" cy="0" r="22" fill="#1e2126" stroke="#2d313a" stroke-width="2" />
-      <circle cx="0" cy="-16" r="1.2" fill="#94a3b8" /><circle cx="16" cy="0" r="1.2" fill="#94a3b8" />
-      <circle cx="0" cy="16" r="1.2" fill="#94a3b8" /><circle cx="-16" cy="0" r="1.2" fill="#94a3b8" />
-      <line x1="0" y1="0" x2="0" y2="-9.5" stroke="#f1f5f9" stroke-width="2" stroke-linecap="round" transform="rotate(253.0)" />
-      <line x1="0" y1="0" x2="0" y2="-14.5" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" transform="rotate(156.0)" />
-      <line x1="0" y1="3" x2="0" y2="-16.5" stroke="#c26d4a" stroke-width="1" stroke-linecap="round" class="second-hand" />
-      <circle cx="0" cy="0" r="2.1" fill="#c26d4a" />
+      <circle cx="0" cy="0" r="22" fill="#171b22" stroke="#262d38" stroke-width="2" />
+      <circle cx="0" cy="-16" r="1.2" fill="#8b95a5" /><circle cx="16" cy="0" r="1.2" fill="#8b95a5" />
+      <circle cx="0" cy="16" r="1.2" fill="#8b95a5" /><circle cx="-16" cy="0" r="1.2" fill="#8b95a5" />
+      <line x1="0" y1="0" x2="0" y2="-9.5" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" transform="rotate(335.5)" />
+      <line x1="0" y1="0" x2="0" y2="-14.5" stroke="#8b95a5" stroke-width="1.5" stroke-linecap="round" transform="rotate(66.0)" />
+      <line x1="0" y1="3" x2="0" y2="-16.5" stroke="#38bdf8" stroke-width="1" stroke-linecap="round" class="second-hand" />
+      <circle cx="0" cy="0" r="2.1" fill="#38bdf8" />
     </g>
 
     <!-- Floating Wall Shelf -->
@@ -228,30 +240,30 @@
       <rect x="24" y="11" width="7" height="21" rx="1.5" fill="#3f6212" />
       <rect x="33" y="6" width="9" height="26" rx="1.5" fill="#d97706" />
       <rect x="44" y="13" width="7" height="19" rx="1.5" fill="#64748b" />
-      <rect x="68" y="4" width="32" height="28" rx="2" fill="#383d47" stroke="#2d313a" stroke-width="1.4" />
-      <circle cx="84" cy="18" r="6.5" fill="#c26d4a" opacity="0.72" />
+      <rect x="68" y="4" width="32" height="28" rx="2" fill="#313a47" stroke="#262d38" stroke-width="1.4" />
+      <circle cx="84" cy="18" r="6.5" fill="#38bdf8" opacity="0.72" />
       <rect x="118" y="14" width="20" height="18" rx="3" fill="#d6d3d1" />
       <g class="vine-sway">
         <path d="M 128 16 Q 140 28 135 42" fill="none" stroke="#2f855a" stroke-width="1.7" />
         <ellipse cx="137" cy="31" rx="4.5" ry="2.6" fill="#38a169" transform="rotate(24 137 31)" />
         <ellipse cx="132" cy="40" rx="4" ry="2.4" fill="#2f855a" transform="rotate(-18 132 40)" />
       </g>
-      <rect x="0" y="32" width="166" height="6" rx="2" fill="#4a3a2d" />
+      <rect x="0" y="32" width="166" height="6" rx="2" fill="#372e28" />
     </g>
 
     <!-- Wooden Studio Desk + Recessed Drawers -->
-    <rect x="0" y="292" width="880" height="24" fill="#4a3a2d" />
-    <rect x="0" y="292" width="880" height="2.5" fill="#5d4a3a" opacity="0.85" />
-    <g stroke="#2d231b" stroke-width="0.9" opacity="0.22">
+    <rect x="0" y="292" width="880" height="24" fill="#372e28" />
+    <rect x="0" y="292" width="880" height="2.5" fill="#4a3e36" opacity="0.85" />
+    <g stroke="#211b17" stroke-width="0.9" opacity="0.22">
       <line x1="40" y1="301" x2="210" y2="301" /><line x1="290" y1="308" x2="430" y2="308" />
       <line x1="680" y1="302" x2="840" y2="302" />
     </g>
-    <polygon points="120,292 435,292 415,316 140,316" fill="#fef08a" opacity="0.09" />
+    
 
-    <rect x="0" y="316" width="880" height="76" fill="#2d231b" />
+    <rect x="0" y="316" width="880" height="76" fill="#211b17" />
     <rect x="0" y="316" width="880" height="3" fill="#000000" opacity="0.16" />
-    <rect x="22" y="328" width="600" height="50" rx="4" fill="none" stroke="#1f1812" stroke-width="1.2" opacity="0.6" />
-    <rect x="638" y="328" width="220" height="50" rx="4" fill="none" stroke="#1f1812" stroke-width="1.2" opacity="0.6" />
+    <rect x="22" y="328" width="600" height="50" rx="4" fill="none" stroke="#14100e" stroke-width="1.2" opacity="0.6" />
+    <rect x="638" y="328" width="220" height="50" rx="4" fill="none" stroke="#14100e" stroke-width="1.2" opacity="0.6" />
     <rect x="726" y="350" width="44" height="5" rx="2.5" fill="#d97706" opacity="0.72" />
 
     <!-- Felt Desk Mat + Sketchbook -->
@@ -307,7 +319,7 @@
       <rect x="17" y="5" width="190" height="94" rx="3" fill="url(#screenGlass)" />
       <rect x="103" y="106" width="18" height="10" fill="#52525b" />
       <rect x="94" y="114" width="36" height="3" rx="1" fill="#71717a" />
-      <rect x="0" y="116" width="224" height="6" rx="2" fill="#4a3a2d" stroke="#000000" stroke-opacity="0.18" />
+      <rect x="0" y="116" width="224" height="6" rx="2" fill="#372e28" stroke="#000000" stroke-opacity="0.18" />
     </g>
 
     <!-- Keyboard + Mouse -->
@@ -316,22 +328,22 @@
 
     <!-- Articulated Architect Lamp -->
     <g transform="translate(744, 158)">
-      
+      <polygon points="18,38 -56,158 92,158" fill="url(#lampLight)" class="lamp-pulse" />
       <path d="M 74 139 Q 94 140 104 134" fill="none" stroke="#27272a" stroke-width="1.6" opacity="0.65" />
       <ellipse cx="56" cy="142" rx="24" ry="3.5" fill="#000000" opacity="0.18" />
       <line x1="56" y1="138" x2="66" y2="86" stroke="#52525b" stroke-width="4" stroke-linecap="round"/>
       <line x1="66" y1="86" x2="24" y2="38" stroke="#52525b" stroke-width="3.5" stroke-linecap="round"/>
       <circle cx="66" cy="86" r="4.5" fill="#71717a" />
-      <path d="M 2 42 Q 18 16 36 42 Z" fill="#d97706" />
+      <path d="M 2 42 Q 18 16 36 42 Z" fill="#f59e0b" />
       <rect x="34" y="134" width="44" height="7" rx="3.5" fill="#3f3f46" />
     </g>
 
     <!-- Ceramic Coffee Mug + Rising Steam -->
     <g transform="translate(686, 266)">
       <ellipse cx="17" cy="32" rx="18" ry="3.2" fill="#000000" opacity="0.16" />
-      <path d="M 9 -4 Q 5 -13 11 -20" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" class="steam-1" />
-      <path d="M 17 -4 Q 21 -14 15 -22" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" class="steam-2" />
-      <path d="M 24 -4 Q 20 -11 25 -18" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" class="steam-3" />
+      <path d="M 9 -4 Q 5 -13 11 -20" fill="none" stroke="#8b95a5" stroke-width="1.5" stroke-linecap="round" class="steam-1" />
+      <path d="M 17 -4 Q 21 -14 15 -22" fill="none" stroke="#8b95a5" stroke-width="1.4" stroke-linecap="round" class="steam-2" />
+      <path d="M 24 -4 Q 20 -11 25 -18" fill="none" stroke="#8b95a5" stroke-width="1.3" stroke-linecap="round" class="steam-3" />
       <rect x="0" y="28" width="34" height="3.5" rx="1.5" fill="#92400e" opacity="0.65" />
       <rect x="4" y="0" width="26" height="28" rx="4" fill="#f5f5f4" stroke="#d6d3d1" />
       <path d="M 30 6 C 39 6, 39 20, 30 20" fill="none" stroke="#e7e5e4" stroke-width="3" />
