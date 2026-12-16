@@ -227,8 +227,8 @@
       <circle cx="0" cy="0" r="22" fill="#171b22" stroke="#262d38" stroke-width="2" />
       <circle cx="0" cy="-16" r="1.2" fill="#8b95a5" /><circle cx="16" cy="0" r="1.2" fill="#8b95a5" />
       <circle cx="0" cy="16" r="1.2" fill="#8b95a5" /><circle cx="-16" cy="0" r="1.2" fill="#8b95a5" />
-      <line x1="0" y1="0" x2="0" y2="-9.5" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" transform="rotate(0.5)" />
-      <line x1="0" y1="0" x2="0" y2="-14.5" stroke="#8b95a5" stroke-width="1.5" stroke-linecap="round" transform="rotate(6.0)" />
+      <line x1="0" y1="0" x2="0" y2="-9.5" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" transform="rotate(155.5)" />
+      <line x1="0" y1="0" x2="0" y2="-14.5" stroke="#8b95a5" stroke-width="1.5" stroke-linecap="round" transform="rotate(66.0)" />
       <line x1="0" y1="3" x2="0" y2="-16.5" stroke="#38bdf8" stroke-width="1" stroke-linecap="round" class="second-hand" />
       <circle cx="0" cy="0" r="2.1" fill="#38bdf8" />
     </g>
